@@ -60,7 +60,7 @@ Before per-company allocation, comparison questions could spend the five retriev
 
 ### Tasks 1.1–4: Public evaluation
 
-The public-set run scored **75/75 across Tasks 1.1–4**: **12/12 tables**, **40/40 documents**, **100% query parsing**, **100% Recall@5**, **100% Task 3**, and **100% Task 4**. All 60 generated answers were correct. The run took 31 seconds and reported an estimated API cost of about **$0.03**. The runner writes its per-question results to the ignored **results.csv** file.
+The public-set run scored **75/75 across Tasks 1.1–4**: **12/12 tables**, **40/40 documents**, **100% query parsing**, **100% Recall@5**, **100% Task 3**, and **100% Task 4**. All 60 generated answers were correct. The runner writes its per-question results to the ignored **results.csv** file.
 
 ### Tasks 1.1–5: Reproduction instructions
 
